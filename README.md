@@ -15,6 +15,6 @@ DITA, Git, GitHub and Figma
 - [How to add a song to a playlist](how-to-add-a-song-to-a-playlist.md)
 - [How to shuffle songs](how-to-shuffle-songs.md)
 - [How to magic shuffle songs](how-to-magic-shuffle-songs.md)
-- How to share playlist(how-to-share-playlist.md)
+- [How to share playlist](how-to-share-playlist.md)
 - How to share songs
 
