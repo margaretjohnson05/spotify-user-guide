@@ -13,7 +13,7 @@ DITA, Git, GitHub and Figma
 ## Topics to cover
 - [How to search a song](how-to-search-a-song.md)
 - [How to add a song to a playlist](how-to-add-a-song-to-a-playlist.md)
-- How to shuffle songs
+- [How to shuffle songs](how-to-shuffle-songs)
 - How to magic shuffle songs
 - How to share playlist
 - How to share songs
