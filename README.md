@@ -16,5 +16,5 @@ DITA, Git, GitHub and Figma
 - [How to shuffle songs](how-to-shuffle-songs.md)
 - [How to magic shuffle songs](how-to-magic-shuffle-songs.md)
 - [How to share playlist](how-to-share-playlist.md)
-- How to share songs
+- [How to share songs](how-to-share-a-song.md)
 
