@@ -1,5 +1,5 @@
 # How to share a playlist
-Did your friend liked your playlist? Well, you can share it now using Spotify. 
+Did your friend like your playlist? Well, you can share it now using Spotify. 
 
 ## Pre-requisites
 - A Spotify account
@@ -15,4 +15,4 @@ Did your friend liked your playlist? Well, you can share it now using Spotify.
 6. Choose Copy link or select an app such as WhatsApp.
 7. Send the link to your friends or family.
 
-![Adding a song to a playlist in Spotify](images/s4.jpg)
+![Sharing a playlist in Spotify](images/s4.jpg)
